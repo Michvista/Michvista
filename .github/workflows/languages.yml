@@ -1,0 +1,35 @@
+name: languages chart
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/languages.py
+      - .github/workflows/languages.yml
+
+permissions:
+  contents: write
+
+concurrency: languages-${{ github.ref }}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/languages.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          # Optional: add this secret to count private repos too.
+          LANGUAGES_TOKEN: ${{ secrets.LANGUAGES_TOKEN }}
+      - name: Commit if the chart changed
+        run: |
+          git add assets/languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update languages chart"
+          git pull --rebase
+          git push

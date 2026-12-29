@@ -41,6 +41,10 @@ I like owning a feature from the first pixel to the last query. Lately that mean
 </p>
 
 <p>
+  <img width="720" src="assets/languages.svg" alt="bar chart of how many of my repos use each language" />
+</p>
+
+<p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Michvista&show_icons=true&hide_border=true&bg_color=f4efe6&title_color=121110&text_color=6e6960&icon_color=121110&include_all_commits=true" alt="github stats" />
   <img height="160" src="https://streak-stats.demolab.com?user=Michvista&hide_border=true&background=f4efe6&ring=121110&fire=121110&currStreakNum=121110&sideNums=121110&currStreakLabel=121110&sideLabels=6e6960&dates=a39d92" alt="streak" />
 </p>
