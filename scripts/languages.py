@@ -6,6 +6,7 @@ Only totals are drawn, never repo names. Forks are skipped.
 """
 import json
 import os
+import re
 import urllib.request
 from collections import Counter
 from html import escape
@@ -15,6 +16,8 @@ PRIVATE_TOKEN = os.environ.get("LANGUAGES_TOKEN")
 TOKEN = PRIVATE_TOKEN or os.environ.get("GITHUB_TOKEN")
 OUT = "assets/languages.svg"
 TOP = 10
+# GitHub's own language colours.
+COLOURS_URL = "https://raw.githubusercontent.com/github-linguist/linguist/main/lib/linguist/languages.yml"
 
 BG, INK, MUTED, GRID = "#f4efe6", "#121110", "#6e6960", "#ddd5c7"
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -45,7 +48,19 @@ def fetch():
     return len(repos), sorted(counts.items(), key=lambda kv: (kv[1], size[kv[0]]), reverse=True)
 
 
-def render(total, ranked):
+def fetch_colours():
+    with urllib.request.urlopen(COLOURS_URL, timeout=30) as response:
+        text = response.read().decode("utf-8")
+    colours, name = {}, None
+    for line in text.splitlines():
+        if match := re.fullmatch(r'"?([^\s"#][^"]*?)"?:', line):
+            name = match[1]
+        elif match := re.fullmatch(r'  color: "(#[0-9A-Fa-f]{6})"', line):
+            colours[name] = match[1]
+    return colours
+
+
+def render(total, ranked, colours):
     top, rest = ranked[:TOP], ranked[TOP:]
     # The axis ends on a fixed step, so bars visibly grow between steps
     # instead of the longest one always filling the width.
@@ -74,7 +89,7 @@ def render(total, ranked):
         r = min(4, w)
         svg.append(f'<text x="{left - 12}" y="{y + 13}" font-size="13" text-anchor="end" fill="{INK}">{escape(name)}</text>')
         svg.append(f'<path d="M{left} {y}h{w - r:.1f}a{r:.1f} {r:.1f} 0 0 1 {r:.1f} {r:.1f}v{16 - 2 * r:.1f}'
-                   f'a{r:.1f} {r:.1f} 0 0 1 -{r:.1f} {r:.1f}h-{w - r:.1f}z" fill="{INK}"/>')
+                   f'a{r:.1f} {r:.1f} 0 0 1 -{r:.1f} {r:.1f}h-{w - r:.1f}z" fill="{colours.get(name, MUTED)}"/>')
         svg.append(f'<text x="{left + w + 8:.1f}" y="{y + 13}" font-size="13" fill="{INK}" '
                    f'stroke="{BG}" stroke-width="4" paint-order="stroke">{count}</text>')
     if rest:
@@ -92,6 +107,7 @@ if __name__ == "__main__":
     if not ranked:
         raise SystemExit("No languages found, keeping the old chart.")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    chart = render(total, ranked, fetch_colours())
     with open(OUT, "w", encoding="utf-8") as f:
-        f.write(render(total, ranked))
+        f.write(chart)
     print(total, ranked)
