@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="426" viewBox="0 0 720 426" role="img" aria-label="Languages across 125 repos: JavaScript in 82, CSS in 75, HTML in 72, TypeScript in 34, Python in 19, Svelte in 13, Shell in 10, EJS in 7, Dockerfile in 7, Kotlin in 5, Jupyter Notebook in 2, PLpgSQL in 2, Solidity in 2, Procfile in 2, Standard ML in 1, Java in 1, Go in 1, C in 1, Rust in 1, PowerShell in 1, Batchfile in 1, Mako in 1, Handlebars in 1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="426" viewBox="0 0 720 426" role="img" aria-label="Languages across 127 repos: JavaScript in 82, CSS in 75, HTML in 73, TypeScript in 34, Python in 18, Svelte in 13, Shell in 9, EJS in 7, Dockerfile in 7, Kotlin in 6, Jupyter Notebook in 2, PLpgSQL in 2, Solidity in 2, Procfile in 2, Java in 1, Go in 1, C in 1, Rust in 1, PowerShell in 1, Batchfile in 1, Lua in 1, Mako in 1, Handlebars in 1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <rect width="720" height="426" rx="6" fill="#f4efe6"/>
 <text x="24" y="36" font-size="18" font-weight="600" fill="#121110">languages across my repos</text>
-<text x="24" y="58" font-size="13" fill="#6e6960">125 repos, 23 languages. each bar is the number of repos using it.</text>
+<text x="24" y="58" font-size="13" fill="#6e6960">127 repos, 23 languages. each bar is the number of repos using it.</text>
 <line x1="150.0" y1="78" x2="150.0" y2="364" stroke="#ddd5c7"/>
 <text x="150.0" y="381" font-size="11" text-anchor="middle" fill="#6e6960">0</text>
 <line x1="280.0" y1="78" x2="280.0" y2="364" stroke="#ddd5c7"/>
@@ -19,20 +19,20 @@
 <path d="M150 112h386.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-386.0z" fill="#663399"/>
 <text x="548.0" y="125" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">75</text>
 <text x="138" y="153" font-size="13" text-anchor="end" fill="#121110">HTML</text>
-<path d="M150 140h370.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-370.4z" fill="#e34c26"/>
-<text x="532.4" y="153" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">72</text>
+<path d="M150 140h375.6a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-375.6z" fill="#e34c26"/>
+<text x="537.6" y="153" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">73</text>
 <text x="138" y="181" font-size="13" text-anchor="end" fill="#121110">TypeScript</text>
 <path d="M150 168h172.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-172.8z" fill="#3178c6"/>
 <text x="334.8" y="181" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">34</text>
 <text x="138" y="209" font-size="13" text-anchor="end" fill="#121110">Python</text>
-<path d="M150 196h94.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-94.8z" fill="#3572A5"/>
-<text x="256.8" y="209" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">19</text>
+<path d="M150 196h89.6a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-89.6z" fill="#3572A5"/>
+<text x="251.6" y="209" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">18</text>
 <text x="138" y="237" font-size="13" text-anchor="end" fill="#121110">Svelte</text>
 <path d="M150 224h63.6a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-63.6z" fill="#ff3e00"/>
 <text x="225.6" y="237" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">13</text>
 <text x="138" y="265" font-size="13" text-anchor="end" fill="#121110">Shell</text>
-<path d="M150 252h48.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-48.0z" fill="#89e051"/>
-<text x="210.0" y="265" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">10</text>
+<path d="M150 252h42.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-42.8z" fill="#89e051"/>
+<text x="204.8" y="265" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">9</text>
 <text x="138" y="293" font-size="13" text-anchor="end" fill="#121110">EJS</text>
 <path d="M150 280h32.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-32.4z" fill="#a91e50"/>
 <text x="194.4" y="293" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">7</text>
@@ -40,7 +40,7 @@
 <path d="M150 308h32.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-32.4z" fill="#384d54"/>
 <text x="194.4" y="321" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">7</text>
 <text x="138" y="349" font-size="13" text-anchor="end" fill="#121110">Kotlin</text>
-<path d="M150 336h22.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-22.0z" fill="#A97BFF"/>
-<text x="184.0" y="349" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">5</text>
-<text x="24" y="410" font-size="12" fill="#6e6960">also: Jupyter Notebook, PLpgSQL, Solidity, Procfile, Standard ML, Java, Go, C, Rust +4 more</text>
+<path d="M150 336h27.2a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-27.2z" fill="#A97BFF"/>
+<text x="189.2" y="349" font-size="13" fill="#121110" stroke="#f4efe6" stroke-width="4" paint-order="stroke">6</text>
+<text x="24" y="410" font-size="12" fill="#6e6960">also: Jupyter Notebook, PLpgSQL, Solidity, Procfile, Java, Go, C, Rust, PowerShell +4 more</text>
 </svg>
